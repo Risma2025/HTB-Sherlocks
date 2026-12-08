@@ -80,7 +80,7 @@ The first hive loaded is `UsrClass.dat`. The `.LOG1` and `.LOG2` transaction log
 
 Once loaded, the left pane shows the folder hierarchy the user browsed. Already we can see several interesting entries: `1.zip` in Downloads, `OT Station 3 internal VPN`, `Engineers Tab`, `OnePassword MasterPass` in Documents, and `a` / `a.zip` in Pictures.
 
-<img width="1366" height="277" alt="4" src="https://github.com/user-attachments/assets/24acc475-9a27-4b8b-86ad-0b4cfae66115" />
+<img width="1366" height="423" alt="4" src="https://github.com/user-attachments/assets/744c22ac-1a81-4a43-bdd6-48fcb31eef6c" />
 
 ---
 
